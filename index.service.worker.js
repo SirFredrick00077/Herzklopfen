@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797639007|3174732';
+const CACHE_VERSION = '1797639507|2793931';
 /** @type {string} */
 const CACHE_PREFIX = 'Herzklopfen-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
